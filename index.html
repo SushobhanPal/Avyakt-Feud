@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Buzzer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="buzzer-board" id="board" data-state="ready">
+    <button
+      type="button"
+      class="half half-red"
+      id="redBtn"
+      aria-label="Red buzzer"
+    >
+      <span class="half-label">RED</span>
+    </button>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <button
+      type="button"
+      class="half half-green"
+      id="greenBtn"
+      aria-label="Green buzzer"
+    >
+      <span class="half-label">GREEN</span>
+    </button>
+
+    <div class="controls" id="controls" aria-live="polite">
+      <div class="winner-badge" id="winnerBadge"></div>
+      <button type="button" class="reset-btn" id="resetBtn">
+        Reset
+      </button>
+    </div>
+
+    <button
+      type="button"
+      class="sound-toggle"
+      id="soundToggle"
+      aria-label="Toggle sound"
+      aria-pressed="true"
+      title="Toggle buzzer sound"
+    >
+      Sound: On
+    </button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
